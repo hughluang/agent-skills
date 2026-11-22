@@ -29,7 +29,7 @@ gh skill install hughluang/agent-skills verify-then-structure
 gh skill install hughluang/agent-skills biztest
 ```
 
-`owned-outcome` 需要能派子代理、向用户提问、使用 git 的宿主，并且只在被点名时启用。`grill-on-prototype` 需要能派子代理、打开浏览器的宿主，并且只在被点名时启用。`verify-then-structure` 只在被点名时启用。`biztest` 需要能分开生产与被测进程、并派子代理的宿主。
+`owned-outcome` 需要能派子代理、向用户提问、使用 git 的宿主，并且只在被点名时启用。`grill-on-prototype` 需要能派子代理、打开浏览器的宿主，并且只在被点名时启用。`verify-then-structure` 只在被点名时启用。`biztest` 需要能分开生产与被测进程、并派子代理的宿主，并且只在被点名时启用。
 
 ## 许可证
 
