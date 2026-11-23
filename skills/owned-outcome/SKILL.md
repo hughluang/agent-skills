@@ -1,17 +1,19 @@
 ---
 name: owned-outcome
-description: "Turn settled intent into integrated work the parent session accepts on evidence it produced itself and then records. The parent plans, gates, and records; subagents research, implement, and review. Use when the user has a finished spec, plan, or tickets and asks to implement it, orchestrate delivery, delegate to subagents, verify, and commit."
+description: "Turn settled intent into integrated work the parent session accepts on evidence it produced itself and then records. The parent plans, gates, and records; subagents research, implement, and review. Only use when the user explicitly names the owned-outcome skill."
 license: MIT
 compatibility: "Needs a host with subagents, a question tool, and git. Invoke explicitly. Review uses review-substance from the same repository."
 metadata:
   author: hughluang
-  version: "1.0.0"
+  version: "1.0.1"
 disable-model-invocation: true
 ---
 
 # Owned Outcome
 
 把一份已定稿的 spec（或一组工单）推进到：全部单元实现、逐批通过 gate、逐单元提交、集成验证通过。主代理做 **planner**，子代理做具体工作。成功标准：每个单元的行为与 spec 一致，有独立验证证据，有对应 commit；最终全量验证通过或剩余失败已证明与本次无关。
+
+仅在用户明确点名 `owned-outcome` 时使用；不要因为用户提到实现、委派、验证、提交 spec/plan/tickets 等泛化请求而自动触发。
 
 ## 角色
 
