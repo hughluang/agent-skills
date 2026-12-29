@@ -1,6 +1,11 @@
 ---
 name: web-research
-description: Delegate web research, verify sources, and deliver cited reports in a dedicated research directory. Use for online investigations of emerging practices or mature solutions, not codebase-only searches.
+description: Delegate web research, verify sources, and deliver cited reports in a dedicated research directory.
+license: MIT
+metadata:
+  author: hughluang
+  version: "1.0.1"
+disable-model-invocation: true
 ---
 
 # Web Research
